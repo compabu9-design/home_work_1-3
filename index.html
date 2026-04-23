@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg1">
+
+<canvas id="particles"></canvas>
+
+<div class="container">
+  <h1>Todo List</h1>
+
+  <button id="themeToggle">🌙 Тема</button>
+  <button id="bgToggle">🖼 Фон</button>
+
+  <div class="input-block">
+    <input type="text" id="input" placeholder="Введите задачу">
+    <button id="add">Добавить</button>
+  </div>
+
+  <div class="filters">
+    <button id="all">Все</button>
+    <button id="active">Активные</button>
+    <button id="completed">Выполненные</button>
+  </div>
+
+  <p id="counter"></p>
+
+  <ul id="list"></ul>
+</div>
+
+<audio id="clickSound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+
+<script src="main.js"></script>
+</body>
+</html>
